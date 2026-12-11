@@ -560,9 +560,55 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="parallel-n64-glide64-shared-shader" type="string" label="30497" help="30498">
+				<setting id="parallel-n64-rice-API" type="string" label="30499" help="30500">
 					<level>0</level>
-					<default>disabled</default>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30228">opengl</option>
+							<option label="30229">vulkan</option>
+							<option label="30227">auto</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="parallel-n64-gln64-API" type="string" label="30501" help="30502">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30228">opengl</option>
+							<option label="30229">vulkan</option>
+							<option label="30227">auto</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="parallel-n64-rice-shared-shader" type="string" label="30503" help="30504">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="parallel-n64-gln64-shared-shader" type="string" label="30505" help="30504">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="parallel-n64-glide64-shared-shader" type="string" label="30497" help="30504">
+					<level>0</level>
+					<default>enabled</default>
 					<constraints>
 						<options>
 							<option label="13106">disabled</option>

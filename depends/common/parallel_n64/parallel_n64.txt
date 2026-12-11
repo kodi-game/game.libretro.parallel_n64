@@ -1,1 +1,1 @@
-parallel_n64 https://github.com/libretro/parallel-n64/archive/40c9311a62f6b362b278dbc5c964fb99d6822d90.tar.gz
+parallel_n64 https://github.com/libretro/parallel-n64/archive/df52ac47ba39cc9708ce493cd046950d8a51c886.tar.gz
